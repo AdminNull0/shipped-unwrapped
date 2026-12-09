@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/format.ts","./src/main.tsx","./src/router.ts","./src/components/handleform.tsx","./src/components/logo.tsx","./src/components/odometer.tsx","./src/components/shell.tsx","./src/pages/board.tsx","./src/pages/crew.tsx","./src/pages/how.tsx","./src/pages/landing.tsx","./src/pages/story.tsx"],"version":"5.9.3"}
