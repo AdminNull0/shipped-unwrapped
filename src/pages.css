@@ -26,6 +26,12 @@
   @media (max-width: 420px) {
     .wordmark-text { display: none; }
   }
+  @media (max-width: 560px) {
+    .field { flex-wrap: wrap; }
+    .field .prefix { display: none; }
+    .field input { padding-inline: 14px; }
+    .field .btn { inline-size: 100%; border-inline-start: 0; border-block-start: 1px solid var(--rule-strong); }
+  }
   .recent li a { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: center; padding: 10px 16px; border-block-end: 1px solid var(--rule); text-decoration: none; font-size: 13px; }
   .recent li:last-child a { border-block-end: 0; }
   .recent img { border-radius: var(--radius-xs); }
